@@ -2,6 +2,9 @@
 
 Two reusable AI agent skills for turning raw product design folders into scannable UX portfolio case studies and keynote-grade presentation decks.
 
+<img width="2688" height="1512" alt="csestudyskills" src="https://github.com/user-attachments/assets/60e36812-24a9-4b4c-852d-3e6456358155" />
+
+
 ## Included Skills
 
 | Skill | Path | Purpose |
